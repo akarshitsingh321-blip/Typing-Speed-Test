@@ -1,3 +1,6 @@
+import os
+os.system('cls')
+import progress
 from time import *
 import random as r
 import mysql.connector as myc
@@ -55,10 +58,31 @@ def mistakes(a,b):
     return c,count
 
 
-testinput=["Computer science with python is a major subject at senior secondary level of CBSE with an aim.",
-           "This subject focuses on concepts of Computer Science and the basics of a programming languages Python",
-           "This textbook has been so designed that it contains inclusive practical sessions at various points in the chapter."]
-sample=r.choice(testinput)
+
+testinput = [
+    "Technology has changed the way people communicate, learn, and work. Computers and smartphones help us access information quickly and connect with people around the world.",
+
+    "Python is a popular programming language known for its simple syntax and readability. It is used in web development, artificial intelligence, automation, and data analysis.",
+
+    "Computer science teaches us how computers process information and solve problems. Programming helps us develop logical thinking and create useful applications.",
+
+    "Artificial intelligence allows machines to perform tasks that usually require human intelligence. It is widely used in virtual assistants, recommendation systems, and self driving cars.",
+
+    "Education plays an important role in building a successful future. It provides knowledge, improves confidence, and helps students develop the skills needed to achieve their goals.",
+
+    "The internet has made communication faster and easier. People can share information, attend online classes, work remotely, and communicate with others from different countries.",
+
+    "Cyber security protects computers, networks, and personal information from digital attacks. Strong passwords, regular updates, and safe browsing habits help protect our data.",
+
+    "Time management is an important skill for students. Planning daily activities, completing assignments on time, and taking regular breaks can improve productivity and reduce stress.",
+
+    "Protecting the environment is everyone's responsibility. Planting trees, saving electricity, reducing plastic waste, and conserving water can help create a healthier planet.",
+
+    "The future of technology will bring exciting changes to our daily lives. Robotics, artificial intelligence, cloud computing, and advanced machines will create new opportunities and challenges."
+]
+
+sample = r.choice(testinput)
+
 print()
 print()
 print(f"\033[99;101;1;3m {sample} \033[0m")
@@ -101,7 +125,13 @@ header=["Date","Time","Speed","Accuracy"]
 table=tab.tabulate(headers=header,tabular_data=data,tablefmt="heavy_grid")
 print("DOU WANT YOU SEE YOUR PROGRESS?????")
 conccesion=input("Write yes OR no = ")
-if conccesion=="yes":
+if conccesion == "yes":
+
     print(f"\033[96;1m{table} \033[0m")
+
+    print("\nOpening your progress graphs...")
+
+    progress.show_progress(my_curser)
+
 else:
-    print("Thank You")
+    print("Thank You!")
