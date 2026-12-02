@@ -21,7 +21,11 @@ Screenshots of the project will be added here.
 
 ## How to Run
 1. Install the required Python packages.
+    RUN THESE COMMANDS in CMD
+       "pip install tabulate"
+       "pip install mysql.connector"
 2. Set up the MySQL database.
+3. Enter your mySQL password in ln-7
 3. Run `project.py`.
 
 ## Author
